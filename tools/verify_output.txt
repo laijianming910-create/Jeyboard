@@ -1,0 +1,60 @@
+dict entries=108578 segmented=108577
+lookup nihao => 你好(hello) | 你(you)[2] | 呢((question))[2] | 泥(mud)[2] | 尼(Buddhist nun)[2] | 拟(doubtful)[2] | 逆(contrary)[2] | 腻(greasy)[2]
+lookup xiexie => 谢谢(thanks) | 泄泻(have diarrhea) | 歇息(have a rest)[5] | 些(some)[3] | 写(write)[3] | 页(head)[3] | 叶(be in harmony)[3] | 斜(inclined)[3]
+lookup xuexi => 学习(study) | 血洗(carry out a bloodbath in) | 谑戏(fun and mockery) | 学校(school) | 血腥(reeking of blood) | 血型(blood group) | 血性(brave) | 雪线(snow line)
+lookup wo => 我(I / me) | 握(hold) | 窝(nest) | 卧(lie) | 我们(we / us) | 我爱(love) | 我国(my country) | 斡(turn)
+lookup pengyou => 朋友(friend) | 朋友圈(Moments) | 朋友妻不可欺(you should not covet your friend's wife) | 捧(hold or offer with both hands)[4] | 碰(touch)[4] | 砰(bang)[4] | 棚(shed)[4] | 鹏(Peng, large fabulous bird)[4]
+lookup diannao => 电脑(computer) | 电脑病毒(computer virus) | 电脑绘图(computer graphics) | 电脑语言(programming language) | 电脑软件(computer software) | 电脑辅助设计(computer-aided design) | 电脑断层扫描(CAT scan) | 电脑辅助工程(computer-aided engineering)
+lookup shouji => 手机(phone) | 收集(gather) | 首级(severed head) | 手记(take notes) | 手迹(someone's original handwriting or painting) | 首季(first season) | 授计(confide a plan to someone) | 首届(first session)
+lookup jianpan => 键盘(keyboard) | 键盘侠(keyboard warrior) | 键盘乐器(keyboard instrument) | 见(see)[4] | 间(between)[4] | 剑(double-edged sword)[4] | 建(establish)[4] | 兼(double)[4]
+lookup yingyu => 英语(English) | 盈余(surplus) | 硬玉(jadeite) | 营运(running) | 应允(give one's assent) | 应运(conform with destiny) | 影院(cinema) | 英语系(anglophone)
+lookup zhongwen => 中文(Chinese) | 重文轻武(value letters and belittle arms) | 中(within)[5] | 种(seed)[5] | 重(heavy)[5] | 钟(handleless cup)[5] | 终(end)[5] | 忠(loyal)[5]
+lookup jintian => 今天(today) | 金田起义(Jintian Uprising) | 进(go forward)[3] | 今(now)[3] | 近(near)[3] | 金(Jurchen Jin dynasty)[3] | 仅(barely)[3] | 尽(the greatest extent)[3]
+lookup mingtian => 明天(tomorrow) | 明天见(food that passes through the digestive) | 命题(proposition)[6] | 名(name)[4] | 明(Ming Dynasty)[4] | 命(life)[4] | 明体(Mincho)[6] | 鸣(cry)[4]
+lookup gongzuo => 工作(work) | 工作日(workday) | 工作组(work team) | 工作者(worker) | 工作服(work clothes) | 工作室(studio) | 工作队(a working group) | 工作台(workbench)
+lookup xuexiao => 学校(school) | 雪鸮(snowy owl) | 血小板(blood platelet) | 学习(study)[5] | 学(learn)[3] | 血洗(carry out a bloodbath in)[5] | 血(blood)[3] | 雪(snow)[3]
+lookup chifan => 吃饭(eat) | 持方(side) | 吃饭皇帝大(eating comes first, then comes everything) | 吃法(way of eating)[5] | 吃(eat)[3] | 离(away from)[3] | 持(hold)[3] | 赤(red)[3]
+lookup shuijiao => 睡觉(sleep) | 水饺(boiled dumpling) | 说(speak)[4] | 水(water)[4] | 睡(sleep)[4] | 水基(water-based)[6] | 税(taxes)[4] | 属(category)[3]
+lookup nh => 你好(hello) | 南海(South China Sea) | 暖和(warm) | 女孩(girl) | 浓厚(dense) | 内河(river that flows only within a country's) | 内涵(meaningful content) | 男孩(boy)
+lookup bj => 北京(Beijing) | 编辑(edit) | 比较(compare) | 不仅(not just) | 不久(not long) | 毕竟(after all) | 不禁(can't help) | 背景(background)
+lookup sj => 世界(world) | 时间(time) | 世纪(century) | 手机(phone) | 睡觉(sleep) | 设计(design) | 实际(reality) | 书记(secretary)
+lookup zg => 中国(China) | 这个(this) | 最高(tallest) | 整个(whole) | 职工(employee) | 祖国(motherland) | 资格(qualifications) | 主管(in charge)
+lookup xx => 谢谢(thanks) | 学校(school) | 学习(study) | 信息(information) | 消息(message) | 现象(phenomenon) | 心想(think to oneself) | 相信(believe)
+lookup wm => 我们(we / us) | 文明(civilized) | 外面(outside) | 外卖(food delivery) | 外贸(foreign trade) | 完美(perfect) | 闻名(well-known) | 未免(unavoidably)
+lookup wsm => 为什么(why) | 乌纱帽(black gauze hat) | 卫生棉(sterilized absorbent cotton wool) | 哇沙米(wasabi) | 微睡眠(microsleep) | 无生命(non-living) | 威斯敏斯特教堂(Westminster Abbey, London) | 卫生棉条(tampon)
+lookup mwt => 没问题(no problem) | 末位淘汰(sacking the worst-performing employee) | 呣(interjection expressing a question)[1]
+lookup dbq => 对不起(sorry) | 东半球(the Eastern Hemisphere) | 大冰期(ice age) | 定标器(scaler) | 杜宾犬(Doberman) | 蹲便器(squat toilet) | 躲避球(dodgeball) | 调兵遣将(move an army and send a general)
+lookup bhys => 不好意思(excuse me / sorry)
+lookup zmy => 怎么样(how is it) | 这么样(thus) | 张曼玉(Maggie Cheung , Hong Kong actress) | 芝麻油(sesame oil) | 遮目鱼(milkfish) | 做满月(celebrate a baby's one-month milestone) | 周末愉快(have a nice weekend!) | 专美于前(monopolize the limelight)
+lookup bhy => 薄荷油(peppermint oil) | 巴哈伊(Baha'i) | 北蝗莺(Middendorff's grasshopper warbler) | 变化音(accidental) | 拨号音(dial tone) | 不好意思(excuse me / sorry) | 扳回一城(recover some lost ground) | 百花运动(Hundred Flowers Campaign , in which Mao)
+lookup nih => 你好(hello) | 拟合(fit) | 霓虹(neon lights) | 泥孩(clay doll) | 泥灰(lime plaster) | 逆火(backfire) | 尼赫鲁(Jawaharlal Nehru , Indian politician, first) | 霓虹灯(neon lights)
+lookup zhongg => 中国(China) | 中古(Sino-Cuban) | 忠告(give someone a word of advice) | 终归(in the end) | 重工(heavy industry) | 中港(PRC and Hong Kong) | 中隔(septum) | 众寡(the many or the few)
+lookup zhonggr => 中国人(Chinese person) | 中国人民解放军(People's Liberation Army , the unified) | 中国人民银行(People's Bank of China) | 中国日报(China Daily) | 中国人民大学(Renmin University of China) | 中国人民志愿军(the Chinese People's Volunteer Army) | 中国人大(China National People's Congress) | 中国人权组织(Human Rights in China)
+lookup laoshis => 老实说(honestly speaking) | 老师(teacher)[6] | 老实(honest)[6] | 老式(old-fashioned)[6] | 老(prefix used before the surname of a person)[3] | 牢实(solid)[6] | 老是(always)[6] | 老视(presbyopia)[6]
+lookup woai => 我爱(love) | 我(I / me)[2] | 握(hold)[2] | 窝(nest)[2] | 卧(lie)[2] | 斡(turn)[2] | 倭(dwarf)[2] | 渥(enrich)[2]
+lookup woaixuexi => 我爱(love)[4] | 我(I / me)[2] | 握(hold)[2] | 窝(nest)[2] | 卧(lie)[2] | 斡(turn)[2] | 倭(dwarf)[2] | 渥(enrich)[2]
+lookup nihaoma => 你好(hello)[5] | 你(you)[2] | 呢((question))[2] | 泥(mud)[2] | 尼(Buddhist nun)[2] | 拟(doubtful)[2] | 逆(contrary)[2] | 腻(greasy)[2]
+lookup lvse => 绿色(green) | 卢瑟福(Rutherford) | 卢塞恩(Lucerne) | 卢瑟(loser) | 卢森堡(Luxembourg) | 滤色镜(color filter) | 绿色和平(Greenpeace) | 绿色食品(clean, unadulterated food product)
+lookup meiwenti => 没问题(no problem) | 没(not have)[3] | 每(every)[3] | 美(beautiful)[3] | 枚(measure word)[3] | 煤(coal)[3] | 梅(plum)[3] | 酶(enzyme)[3]
+lookup zhongguo => 中国(China) | 中国籍(Chinese) | 中国画(Chinese painting) | 中国式(Chinese style) | 中国化(sinicize) | 中国钹(China cymbal) | 中国海(the China Seas) | 中国菜(Chinese cuisine)
+lookup beijing => 北京(Beijing) | 背景(background) | 北京市(Beijing municipality, capital of the) | 北京大学(Peking University) | 北京咳("Beijing cough", respiratory problems) | 北京话(Beijing dialect) | 北京人(Beijing resident) | 北京音(Beijing pronunciation)
+lookup xihuan => 喜欢(like) | 恓惶(busy and restless) | 溪黄草(Rabdosia lophanthoides , herb plant of) | 西黄鹡鸰(western yellow wagtail) | 羲皇上人(person from ages immemorial) | 细化(give a more granular level of detail)[5] | 西(west)[2] | 系(system / tie)[2]
+lookup weishenme => 为什么(why) | 委身(give oneself wholly to)[7] | 威慑(deter)[6] | 为(for / as)[3] | 未(not yet)[3] | 位((measure word for people))[3] | 微(ancient Chinese state near present-day)[3] | 味(taste)[3]
+lookup zenme => 怎么(how) | 怎么样(how is it) | 怎么办(what's to be done) | 怎么了(What's up?) | 怎么着(what?) | 怎么得了(how can this be?) | 怎么搞的(How did it happen?) | 怎么回事(what's the matter?)
+preedit nihao => ni hao
+preedit woaixuexi => wo ai xue xi
+preedit nihaoma => ni hao ma
+preedit xuexiyingyu => xue xi ying yu
+preedit zhongguoren => zhong guo ren
+preedit nh => nh
+preedit nihm => ni hm
+
+-- learning simulation --
+before learn sj top: ['世界', '时间', '世纪', '手机', '睡觉']
+after choosing 手机 for sj (last-choice pin) sj => 手机(phone) | 世界(world) | 时间(time) | 世纪(century) | 睡觉(sleep) | 设计(design) | 实际(reality) | 书记(secretary)
+woai candidates plain: ['爱', '唉', '埃', '挨', '矮']
+ai after prev=我 with bigram 我|爱 x5 ai => 爱(love) | 唉(interjection or grunt of agreement or) | 埃(dust) | 挨(in order) | 矮(short) | 埃及(Egypt) | 爱国(love one's country) | 挨饿(go hungry)
+learned phrase via 简拼 nhm => 你好吗(hello ? ) | 牛海绵状脑病(bovine spongiform encephalopathy, BSE)
+learned phrase via full pinyin nihaoma => 你好吗(hello ? ) | 你好(hello)[5] | 你(you)[2] | 呢((question))[2] | 泥(mud)[2] | 尼(Buddhist nun)[2] | 拟(doubtful)[2] | 逆(contrary)[2]
+learned phrase via 简拼 waxx => 我爱学习(I love study) | 瓦(roof tile)[2] | 挖(dig)[2] | 娃(baby)[2] | 哇(Wow!)[2] | 蛙(frog)[2] | 袜(socks)[2] | 洼(depression)[2]
+xx with boost 谢谢 x20 xx => 谢谢(thanks) | 学校(school) | 学习(study) | 信息(information) | 消息(message) | 现象(phenomenon) | 心想(think to oneself) | 相信(believe)

@@ -1,0 +1,93 @@
+input    first  exact?  top8
+shi      是      True    是 时 使 事 市 师 实 式
+de       的      True    的 得 德 地 锝 嘚 等 灯
+le       了      True    了 乐 勒 仂 扐 砳 阞 鳓
+wo       我      True    我 握 窝 卧 斡 倭 沃 渥
+ta       他      True    他 她 它 塔 踏 塌 榻 鳎
+zai      在      True    在 再 载 灾 栽 宰 仔 崽
+you      有      True    有 又 由 右 游 油 优 尤
+ren      人      True    人 任 认 忍 仁 刃 韧 壬
+da       大      True    大 打 达 答 搭 鞑 嗒 哒
+xiao     小      True    小 笑 消 孝 效 销 萧 晓
+shang    上      True    上 伤 商 尚 赏 晌 绱 熵
+xia      下      True    下 辖 夏 瞎 峡 虾 侠 狭
+lai      来      True    来 赖 莱 涞 崃 癞 籁 赉
+qu       去      True    去 区 取 曲 趋 娶 驱 屈
+shuo     说      True    说 朔 搠 烁 蒴 槊 妁 欶
+kan      看      True    看 砍 堪 刊 坎 勘 侃 墈
+ting     听      True    听 停 厅 挺 亭 廷 庭 汀
+xiang    向      True    向 想 相 像 乡 项 象 香
+dao      到      True    到 道 倒 刀 岛 导 盗 捣
+gei      给      True    给 给力 给以 给定 假掰 给脸 给面子 给脸不要脸
+ba       把      True    把 吧 罢 八 巴 拔 爸 粑
+bei      被      True    被 北 背 倍 备 杯 碑 辈
+rang     让      True    让 嚷 壤 攘 瓤 禳 穰 勷
+cong     从      True    从 鍐 璁 丛 葱 聪 熜 匆
+dui      对      True    对 队 堆 兑 怼 碓 譈 追
+he       和      True    和 河 喝 何 核 合 呵 荷
+ye       也      True    也 业 夜 爷 野 耶 叶 页
+hai      还      True    还 海 害 骇 嗐 嗨 氦 骸
+dou      斗      True    斗 豆 抖 兜 陡 窦 逗 都
+hui      会      True    会 回 挥 毁 灰 绘 汇 烩
+neng     能      True    能 能力 能够 能否 能级 能源 能耐 能耗
+yao      要      True    要 药 咬 腰 摇 幺 妖 邀
+jiu      就      True    就 酒 九 久 旧 救 究 揪
+zhe      这      True    这 者 折 哲 遮 摺 悊 着
+na       那      True    那 拿 哪 纳 钠 呐 南 捺
+mei      没      True    没 每 美 煤 枚 梅 眉 妹
+guo      过      True    过 国 果 郭 锅 裹 椁 猓
+zi       自      True    自 字 子 资 紫 姊 缁 滋
+li       里      True    里 力 李 立 理 利 礼 历
+hou      后      True    后 厚 候 猴 侯 吼 喉 鲎
+qian     前      True    前 钱 千 迁 潜 牵 签 铅
+dong     东      True    东 动 洞 懂 冬 董 冻 侗
+xi       西      True    西 系 喜 细 浠 洗 戏 吸
+nan      南      True    南 难 楠 喃 戁 暔 蝻 諵
+jian     见      True    见 间 建 剑 兼 件 渐 舰
+yu       与      True    与 于 鱼 余 欲 玉 语 御
+ni       你      True    你 泥 尼 拟 逆 腻 妮 霓
+hao      好      True    好 号 灏 豪 毫 浩 耗 蒿
+xue      学      True    学 血 雪 穴 薛 削 靴 谑
+jia      家      True    家 加 架 假 甲 夹 嘉 佳
+zhong    中      True    中 重 种 终 钟 忠 肿 冢
+wen      问      True    问 文 闻 温 稳 吻 纹 璺
+ri       日      True    日 驲 日子 日期 日本 日益 日历 日趋
+yue      月      True    月 越 曰 约 跃 瀹 岳 阅
+shui     水      True    水 睡 税 说 帨 水力 水系 水泥
+huo      或      True    或 火 活 获 货 佸 伙 祸
+shan     山      True    山 善 闪 扇 珊 擅 衫 膳
+chuan    传      True    传 穿 船 川 串 喘 椽 舛
+tian     天      True    天 田 甜 添 填 提案 舔 忝
+di       地      True    地 第 低 底 弟 抵 棣 递
+feng     风      True    风 封 奉 峰 缝 疯 丰 蜂
+yun      运      True    运 云 允 晕 韵 孕 郧 匀
+dian     点      True    点 电 殿 店 典 垫 颠 碘
+che      车      True    车 撤 扯 彻 掣 澈 屮 坼
+ma       马      True    马 吗 么 骂 妈 杩 嘛 麻
+long     龙      True    龙 隆 笼 拢 垄 聋 珑 砻
+hu       湖      True    湖 忽 虎 胡 户 呼 护 互
+niao     尿      True    尿 鸟 袅 脲 嬲 茑 鸟儿 尿液
+hua      话      True    话 花 化 画 华 划 滑 哗
+cao      草      True    草 操 曹 槽 漕 嘈 糙 肏
+shu      属      True    属 书 数 树 熟 输 叔 疏
+lin      林      True    林 临 邻 鳞 磷 琳 淋 拎
+sen      森      True    森 椮 森林 鬙 森严 僧侣 僧人 森然
+jin      进      True    进 今 近 金 仅 尽 紧 劲
+mu       目      True    目 木 墓 母 亩 幕 姆 牧
+tu       图      True    图 土 突 吐 涂 途 秃 兔
+wang     王      True    王 往 望 网 忘 亡 汪 旺
+xin      新      True    新 心 信 辛 锌 薪 欣 衅
+shou     手      True    手 受 首 收 守 授 兽 瘦
+kou      口      True    口 扣 叩 寇 抠 芤 簆 鷇
+er       而      True    而 二 儿 耳 尔 饵 贰 栭
+zu       组      True    组 族 卒 阻 租 祖 足 镞
+
+regression:
+nihao ['你好'] {}
+jianpan ['键盘', '键盘侠', '键盘乐器'] {'键盘': 1}
+xuexi ['学习', '血洗', '谑戏', '学校', '血腥', '血型', '血性', '雪线', '雪蟹', '雪鞋'] {}
+jian ['见', '间', '建', '剑', '兼', '件', '渐', '舰', '箭', '尖'] {'间': 2, '见': 1}
+yu ['与', '于', '鱼', '余', '欲', '玉', '语', '御', '雨', '愈'] {'预': 17, '于': 2, '与': 1, '语': 7}
+
+top-5 exact singles beyond position 15: [('jian', '简', 18), ('yu', '预', 17)] (2 total)
+FAILURES: none

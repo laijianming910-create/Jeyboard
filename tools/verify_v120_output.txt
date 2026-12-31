@@ -1,0 +1,57 @@
+== regression ==
+nihao                        -> 你好(hello,L1,吃5) | 尿(urinate,L3,吃5) | 鸟(bird,L4,吃5) | 利好(something that engen,L5,吃5) | 袅(delicate,L5,吃5)
+xiexie                       -> 谢谢(thanks,L1,吃6) | 泄泻(have diarrhea,L5,吃6) | 歇息(have a rest,L4,吃5) | 些(some,L1,吃3) | 写(write,L2,吃3)
+xuexi                        -> 学习(study,L1,吃5) | 血洗(carry out a bloodbat,L5,吃5) | 谑戏(fun and mockery,L5,吃5) | 学校(school,L1,吃5) | 血腥(reeking of blood,L4,吃5)
+jianpan                      -> 键盘(keyboard,L2,吃7) | 键盘侠(keyboard warrior,L5,吃7) | 键盘乐器(keyboard instrument,L5,吃7) | 碾盘(millstone,L5,吃7) | 见(see,L1,吃4)
+yingyu                       -> 英语(English,L2,吃6) | 盈余(surplus,L5,吃6) | 硬玉(jadeite,L5,吃6) | 营运(running,L4,吃6) | 应允(give one's assent,L5,吃6)
+nh                           -> 你好(hello,L1,吃2) | 南海(South China Sea,L3,吃2) | 暖和(warm,L3,吃2) | 女孩(girl,L4,吃2) | 浓厚(dense,L4,吃2)
+bhys                         -> 不好意思(excuse me,L3,吃4)
+hao                          -> 好(good,L1,吃3) | 号(call out,L1,吃3) | 灏(vast,L3,吃3) | 豪(grand,L4,吃3) | 好的(okay,L1,吃3)
+== typo correction ==
+nihap                        -> 你好(hello,L1,吃5) | 泥孩(clay doll,L5,吃5) | 你哈珀(you Harper,L5,吃5) | 你(you,L1,吃2) | 呢((question),L3,吃2)
+niha                         -> 你好(hello,L1,吃4) | 泥孩(clay doll,L5,吃4) | 泥巴(mud,L5,吃4) | 拟合(fit,L5,吃4) | 尼雅(Niya, ancient kingdo,L5,吃4)
+niihao                       -> 你好(hello,L1,吃6) | 内耗(internal friction,L5,吃6) | 你(you,L1,吃2) | 呢((question),L3,吃2) | 泥(mud,L2,吃2)
+xuexii                       -> 学习(study,L1,吃6) | 血洗(carry out a bloodbat,L5,吃6) | 谑戏(fun and mockery,L5,吃6) | 雪蟹(snow crab,L5,吃6) | 雪鞋(snowshoes,L5,吃6)
+jianpn                       -> 键盘(keyboard,L2,吃6) | 建安(reign name at the en,L5,吃6) | 俭朴(thrifty and simple,L4,吃6) | 简朴(simple,L5,吃6) | 简谱(music notation in wh,L5,吃6)
+zhongwn                      -> 中文(Chinese,L2,吃7) | 中午(noon,L3,吃7) | 重物(heavy object,L5,吃7) | 中(within,L1,吃5) | 重案(major case,L5,吃7)
+xuexi                        -> 学习(study,L1,吃5) | 血洗(carry out a bloodbat,L5,吃5) | 谑戏(fun and mockery,L5,吃5) | 学校(school,L1,吃5) | 血腥(reeking of blood,L4,吃5)
+pengyuo                      -> 朋友(friend,L1,吃7) | 捧托(hold up with both ha,L5,吃7) | 捧(hold or offer with b,L4,吃4) | 碰(touch,L3,吃4) | 砰(bang,L4,吃4)
+diannaoo                     -> 电脑(computer,L2,吃8) | 电脑噢(computer oh,L4,吃8) | 点(o'clock,L1,吃4) | 电(lightning,L2,吃4) | 殿(palace hall,L2,吃4)
+souji                        -> 搜集(gather,L4,吃5) | 搜救(search and rescue,L5,吃5) | 搜检(search out,L5,吃5) | 搜救犬(search and rescue do,L5,吃5) | 手机(phone,L1,吃5)
+== segmentation / long input ==
+woaixuexiyingyu              -> 我爱学习英语(love study English,L2,吃15) | 我爱(love,L2,吃4) | 我(I,L1,吃2) | 握(hold,L3,吃2) | 窝(nest,L3,吃2)
+nihaomawoshijie              -> 你好吗我世界(hello (question) I w,L1,吃15) | 你好(hello,L1,吃5) | 你(you,L1,吃2) | 呢((question),L3,吃2) | 泥(mud,L2,吃2)
+wojintianquxuexiao           -> 我今天去学校(I today go school,L1,吃18) | 我(I,L1,吃2) | 握(hold,L3,吃2) | 窝(nest,L3,吃2) | 卧(lie,L4,吃2)
+ni'hao'ma                    -> 你好吗(you good (question),L1,吃9) | 你好(hello,L1,吃6) | 你(you,L1,吃2) | 呢((question),L3,吃2) | 泥(mud,L2,吃2)
+woaixuexi                    -> 我爱学习(love study,L2,吃9) | 我爱(love,L2,吃4) | 我(I,L1,吃2) | 握(hold,L3,吃2) | 窝(nest,L3,吃2)
+zhongguorenmin               -> 中国人民(China the people,L1,吃14) | 中国人民大学(Renmin University of,L5,吃14) | 中国人民银行(People's Bank of Chi,L5,吃14) | 中国(China,L1,吃8) | 中国人(Chinese person,L5,吃11)
+mngtianwoyaoshangbanle       -> 明天我要上班了(tomorrow I want go t,L3,吃22) | 呣(interjection express,L5,吃1)
+xyzabc                       -> xyzabc(,L3,吃6)
+nihaoxyz                     -> 你好(hello,L1,吃5) | 你(you,L1,吃2) | 你好yz(hello,L1,吃8) | 呢((question),L3,吃2) | 泥(mud,L2,吃2)
+== difficulty examples ==
+你好 freq=30000 gloss='hello' level=1
+谢谢 freq=30000 gloss='thanks' level=1
+学习 freq=20000 gloss='study' level=1
+键盘 freq=8000 gloss='keyboard' level=2
+英语 freq=15000 gloss='English' level=2
+放弃 freq=3181 gloss='renounce' level=3
+学术 freq=3206 gloss='learning' level=3
+电脑 freq=15000 gloss='computer' level=2
+朋友 freq=20000 gloss='friend' level=1
+好好 freq=2640 gloss='in perfectly good condition' level=4
+锕 freq=67 gloss='actinium' level=5
+level 1: 安全=safe, 保持=keep, 包括=comprise
+level 2: 爱国=love one's count, 案件=case, 安排=arrange
+level 3: 阿哥=elder brother, 埃及=Egypt, 爱情=romance
+level 4: 挨打=take a beating, 爱好=like, 爱护=cherish
+level 5: 阿爸=Abba, 阿鼻=Ceaseless pain ,, 阿比=Abby
+== timing (avg per lookup, ms) ==
+n                      0.626 ms
+ni                     1.021 ms
+nih                    0.448 ms
+nihao                  0.301 ms
+nihap                  0.462 ms
+woaixuexiyingyu        2.782 ms
+nihaomawoshijie        4.196 ms
+jianpan                0.819 ms
+zhongwn                1.314 ms

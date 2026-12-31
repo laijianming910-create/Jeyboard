@@ -1,0 +1,13 @@
+english.tsv: 51125 words, 43995 with Chinese
+eng -> [('English', '英语', 1), ('England', '英格兰', 2), ('engine', '发动机', 2), ('engage', '参与', 4), ('engaged', 'a. 忙碌的', 2), ('engines', '火车头', 2)]  (5.81ms)
+keyb -> [('keyboard', '键盘', 2), ('key', '钥匙', 1), ('keyboards', '键盘乐器', 3), ('keys', '关键帧', 2), ('kerb', '街头的边石', 5)]  (0.33ms)
+stud -> [('study', '学习', 1), ('student', '学生', 1), ('students', '学生', 1), ('studio', '工作室', 2), ('studies', '研究', 1), ('stud', '装饰钮扣', 3)]  (0.03ms)
+hell -> [('hello', '你好', 1), ('hell', '地狱', 1), ('heller', '捷克货币', 4), ('hells', '地狱（hell的复数）', 4), ('hellish', 'a. 地狱的', 4), ('hellhole', '地狱般可怕的地方', 4)]  (0.03ms)
+thank -> [('thank', '谢谢', 1), ('thanks', '谢谢', 1), ('thanksgiving', '感谢', 2), ('thankful', 'a. 感谢的', 3), ('thanked', '谢谢', 3), ('thanking', '谢谢', 3)]  (0.11ms)
+compu -> [('computer', '电脑', 1), ('computers', '计算机', 1), ('computing', '计算', 2), ('compute', '计算, 估算', 3), ('compulsory', 'a. 被强制的', 3), ('compulsive', 'a. 强制的', 4)]  (0.06ms)
+helo -> [('hello', '你好', 1), ('help', '帮忙', 1), ('hell', '地狱', 1), ('helo', '直升机', 4), ('held', 'hold的过去式和过去分词', 2), ('hero', '英雄', 2)]  (0.27ms)
+keybord -> [('keyboard', '键盘', 2), ('keyword', '关键字', 2)]  (0.32ms)
+nihap (via nihao) -> [('你好', 'hello', 30000)]
+nihao (via nihao) -> [('你好', 'hello', 30000)]
+xuexi (via xuexi) -> [('学习', 'study', 20000), ('血洗', 'carry out a bloodbath in', 40), ('谑戏', 'fun and mockery', 3)]
+dict.tsv: 108578 entries
